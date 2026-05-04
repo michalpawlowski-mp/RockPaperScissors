@@ -1,6 +1,6 @@
 # ✊ Rock, Paper, Scissors
 
-Prosta gra w Kamień, Papier, Nożyce napisana w czystym HTML, CSS i JavaScript (Vanilla JS). Projekt stworzony jako część nauki frontendowej — bez frameworków, bez bibliotek, tylko podstawy.
+Prosta gra w Kamień, Papier, Nożyce napisana w czystym HTML, CSS i JavaScript (Vanilla JS).
 
 ## 🎮 Demo
 
@@ -10,7 +10,7 @@ Prosta gra w Kamień, Papier, Nożyce napisana w czystym HTML, CSS i JavaScript 
 
 1. Sklonuj repozytorium:
    ```bash
-   git clone https://github.com/twoj-username/RockPaperScissors.git
+   git clone https://github.com/michalpawlowski-mp/RockPaperScissors
    ```
 2. Wejdź do folderu projektu:
    ```bash
@@ -44,5 +44,4 @@ Projekt zbudowany metodą **mobile first** — domyślny układ działa na telef
 
 ## 👤 Autor
 
-**Michał Pawłowski**
 💡 Stworzony przez [Michał Pawłowski (Linkedin)](https://www.linkedin.com/in/michalpawlowski-mp/)
